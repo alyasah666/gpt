@@ -1,0 +1,16 @@
+{
+  "name": "devflow",
+  "version": "1.0.0",
+  "description": "A modern open-source developer productivity toolkit.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "license": "MIT"
+}
