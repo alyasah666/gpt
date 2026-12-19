@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0" />
+
+  <meta name="description"
+        content="DevFlow — Your local developer productivity toolkit." />
+
+  <meta name="theme-color" content="#101114" />
+
+  <title>DevFlow | Developer Toolkit</title>
+
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <div class="app-shell">
+
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-icon">&lt;/&gt;</div>
+        <div>
+          <h1>DevFlow</h1>
+          <span>Developer Toolkit</span>
+        </div>
+      </div>
+
+      <nav id="navigation" aria-label="Main navigation"></nav>
+
+      <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        Local workspace
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="menu-toggle"
+                  class="icon-button mobile-menu"
+                  aria-label="Toggle navigation">
+            ☰
+          </button>
+
+          <span class="breadcrumb">Workspace</span>
+          <span class="breadcrumb-divider">/</span>
+          <span id="current-page">Dashboard</span>
+        </div>
+
+        <button id="theme-toggle"
+                class="icon-button"
+                aria-label="Toggle colour theme">
+          ◐
+        </button>
+      </header>
+
+      <div id="content" class="content"></div>
+    </main>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
